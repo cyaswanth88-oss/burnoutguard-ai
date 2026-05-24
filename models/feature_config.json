@@ -1,0 +1,16 @@
+{
+  "feature_names": [
+    "Designation",
+    "Resource Allocation",
+    "Mental Fatigue Score",
+    "Company Type"
+  ],
+  "n_features": 4,
+  "burnout_threshold": 0.5,
+  "categorical_mappings": {
+    "Company Type": {
+      "Product": 0,
+      "Service": 1
+    }
+  }
+}

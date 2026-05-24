@@ -1,0 +1,3 @@
+cd ~/Documents/burnoutguard-api
+source venv/bin/activate
+python app.py
