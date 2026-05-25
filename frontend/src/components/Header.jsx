@@ -12,8 +12,7 @@ export default function Header({ activePage }) {
   };
 
   return (
-    <header className="fixed top-0 left-60 right-0 h-16 bg-[#1E293B] border-b border-[#334155] flex items-center justify-between px-6 z-40">
-
+<header className="fixed top-0 right-0 h-16 bg-[#1E293B] border-b border-[#334155] flex items-center justify-between px-6 z-40" style={{ left: "260px" }}>
       {/* Left - Page Title */}
       <div>
         <h1 className="text-white font-semibold text-lg">

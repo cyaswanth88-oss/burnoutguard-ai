@@ -108,7 +108,7 @@ export default function Dashboard() {
   return (
     <div className="space-y-6">
       {/* KPI Cards */}
-      <div className="grid grid-cols-4 gap-4">
+      <div className="grid grid-cols-4 gap-4 mb-4">
         {kpis.map((kpi) => {
           const Icon = kpi.icon;
           return (

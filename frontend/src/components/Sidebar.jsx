@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { LayoutDashboard, Brain, Users, Info, Flame } from "lucide-react";
 
 const navItems = [
@@ -10,8 +9,10 @@ const navItems = [
 
 export default function Sidebar({ activePage, setActivePage }) {
   return (
-    <div className="fixed left-0 top-0 h-screen w-60 bg-[#1E293B] border-r border-[#334155] flex flex-col z-50">
-      
+    <div
+      className="fixed left-0 top-0 h-screen bg-[#1E293B] border-r border-[#334155] flex flex-col z-50"
+      style={{ width: "240px" }}
+    >
       {/* Logo */}
       <div className="flex items-center gap-3 px-6 py-5 border-b border-[#334155]">
         <Flame className="text-[#6366F1]" size={24} />

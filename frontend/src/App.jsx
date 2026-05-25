@@ -20,12 +20,14 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0F172A]">
+    <div className="min-h-screen bg-[#0F172A] flex">
       <Sidebar activePage={activePage} setActivePage={setActivePage} />
-      <Header activePage={activePage} />
-      <main className="ml-64 pt-20 px-8 py-6 min-h-screen bg-[#0F172A]">
-        {renderPage()}
-      </main>
+      <div className="flex-1 flex flex-col min-h-screen" style={{ marginLeft: "260px" }}>
+        <Header activePage={activePage} />
+        <main className="flex-1 p-8 bg-[#0F172A]" style={{ marginTop: "80px" }}>
+          {renderPage()}
+        </main>
+      </div>
     </div>
   );
 }
